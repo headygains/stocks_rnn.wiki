@@ -1,7 +1,7 @@
 ## Required Dependencies: #
 - Python 3.5.X
 - PIP
-- pandas
+- pandas_datareader
 - numpy
 - tensorflow
 
